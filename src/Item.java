@@ -1,7 +1,7 @@
 public interface Item {
 
-    public int getID();
-    public String getManufacturerName();
-    public double getPrice();
+     int getID();
+     String getManufacturerName();
+     double getPrice();
 
 }
